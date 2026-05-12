@@ -64,7 +64,7 @@ Open Discord again. Plugin should be loaded.
 2. Find **SpotifySearch**, turn it on.
 3. Click the gear icon, paste your Client ID and Client Secret (from the Spotify Dashboard).
 
-Done. Try `/spotify query: bohemian rhapsody` in any channel.
+Done. Try `/spotify query: songname` in any channel.
 
 ## Disclaimer
 
@@ -103,7 +103,7 @@ The account that owns the Spotify app needs Premium. No workaround.
 Your Vencord is too old for `file://...?base64` imports. Update to latest Dev Build.
 
 **Embed player is blank**
-Discord might be blocking `open.spotify.com` iframes via CSP. Open DevTools (Ctrl+Shift+I) → Console for the actual error, open an issue.
+Discord might be blocking `open.spotify.com` iframes via CSP. Open DevTools (Ctrl+Shift+I) → Console for the actual error, open an issue or dm me on discord: raizefastohand.
 
 ## License
 
